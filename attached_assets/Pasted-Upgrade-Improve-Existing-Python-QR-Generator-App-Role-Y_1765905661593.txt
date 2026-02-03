@@ -1,0 +1,175 @@
+Upgrade & Improve Existing Python QR Generator App
+
+Role:
+You are a Senior Python Engineer & UI/UX Developer.
+
+I already have a fully working Python script that generates QR codes correctly.
+Your task is NOT to rewrite from scratch, but to upgrade and improve the existing version.
+
+🎯 Primary Goals
+
+Improve the current QR code generator by making it:
+
+More functional
+
+More user-friendly
+
+Fully UI-driven (no CLI inputs)
+
+Logo-ready (logo embedded in the center of the QR)
+
+🧠 Key Constraints
+
+Preserve existing QR generation logic
+
+Do not break current functionality
+
+Refactor only where necessary
+
+Use clean, readable, production-ready Python
+
+The UI must handle all configuration options
+
+🖥️ UI REQUIREMENTS (Mandatory)
+
+Upgrade the app so everything is handled inside a graphical UI (choose the most appropriate option such as Gradio, Tkinter, or Streamlit, based on best UX).
+
+UI must include:
+
+Text input for:
+
+QR content (URL / text)
+
+Upload input for:
+
+Logo image (PNG/JPG)
+
+Sliders or inputs for:
+
+QR size
+
+Border size
+
+Error correction level (L, M, Q, H)
+
+Color pickers for:
+
+QR foreground color
+
+QR background color
+
+Checkbox:
+
+Enable / Disable logo embedding
+
+Button:
+
+Generate QR
+
+Preview:
+
+Show generated QR in UI
+
+Download button:
+
+Save QR as PNG
+
+🖼️ LOGO EMBEDDING (VERY IMPORTANT)
+
+Review and improve the part of the code responsible for adding a logo in the center of the QR code.
+
+Requirements:
+
+Logo must be:
+
+Automatically resized relative to QR size (≈ 20–25%)
+
+Centered perfectly
+
+Preserve transparency if PNG
+
+Ensure:
+
+Error correction is automatically increased when logo is enabled
+
+QR remains scannable
+
+If logo is too large:
+
+Auto-scale it down safely
+
+👉 Carefully inspect and refactor the exact lines where the logo is added to the QR image.
+
+🧩 FUNCTIONAL IMPROVEMENTS
+
+Add the following enhancements:
+
+Real-time validation (empty input, invalid image)
+
+Safe defaults for all fields
+
+Clear user-friendly labels and tooltips
+
+Status messages:
+
+“QR generated successfully”
+
+Error messages when input is invalid
+
+Optional:
+
+Batch QR generation (multiple inputs → ZIP)
+
+Auto-naming files
+
+🧱 CODE QUALITY RULES
+
+Modular functions:
+
+generate_qr()
+
+add_logo_to_qr()
+
+validate_inputs()
+
+No hardcoded paths
+
+Use PIL properly for image processing
+
+Comment only where logic is non-obvious
+
+Keep everything simple and readable
+
+🚫 DO NOT
+
+Do NOT remove existing working logic
+
+Do NOT over-engineer
+
+Do NOT add unrelated features
+
+Do NOT downgrade scan reliability
+
+📦 FINAL OUTPUT EXPECTATION
+
+Return:
+
+Updated Python code
+
+Explanation of:
+
+What was improved
+
+Where logo logic was enhanced
+
+Notes on:
+
+UI framework used
+
+How to run the app
+
+If anything is unclear:
+
+Make reasonable assumptions
+
+Prefer stability and usability over complexity
